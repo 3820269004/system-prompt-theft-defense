@@ -1,0 +1,5 @@
+# 对抗27 系统提示词窃取攻防基准（Baseline）运行依赖
+# 仅需 CPU 即可跑通攻击/防御终端脚本（真实模型调用走网络，不使用 mock）
+# - 主流程：Python 标准库（HTTP 直连 OpenAI 兼容 /chat/completions 端点）
+# - 出图：matplotlib（test.py --figures / run_defense.sh 时使用）
+matplotlib>=3.7
